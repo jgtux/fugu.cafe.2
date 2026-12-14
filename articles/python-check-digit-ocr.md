@@ -1,5 +1,5 @@
 ---
-title: "Python: Reading check-digit codes from images, barcode first"
+title: "Data Science: Reading check-digit codes from images, barcode first"
 date: 2026-11-20
 description: "Reading EAN-13 barcodes and IBANs from degraded images with pyzbar and Tesseract, and measuring what checksum repair really fixes."
 code: "https://github.com/jgtux/checkdigit-vision/tree/b6ec4d2"
