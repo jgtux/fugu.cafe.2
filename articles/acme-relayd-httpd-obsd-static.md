@@ -220,6 +220,6 @@ $ doas rcctl start relayd
 
 If everything is OK, your static site is now fully served by OpenBSD,
 using `httpd(8)` for content, `relayd(8)` for TLS termination and
-headers, and `acme-client(1)` for certificate management. It’s a
+headers, and `acme-client(1)` for certificate management. It's a
 simple, secure and minimal setup, entirely maintained within the
 system itself.

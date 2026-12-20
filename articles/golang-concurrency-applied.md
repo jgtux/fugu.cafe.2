@@ -368,7 +368,7 @@ such as:
 ### `context` package
 
 In back-end applications, you often need a way to cancel operations,
-set deadlines or timeouts, or pass request-scoped data, and that’s
+set deadlines or timeouts, or pass request-scoped data, and that's
 where the `context` package shines.
 
 Here is an example using `net/http` with a request-scoped
@@ -433,4 +433,4 @@ If everything is set up correctly, your Go back-end can now
 efficiently handle multiple tasks concurrently, using goroutines for
 lightweight concurrency, channels and sync primitives for safe
 operations, and the `context` package for managing request lifetimes.
-It’s a simple, robust, and responsive setup.
+It's a simple, robust, and responsive setup.

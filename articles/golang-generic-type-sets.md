@@ -31,7 +31,7 @@ efficiency and performance.
 
 ## The problem
 
-To understand why this works, it’s important to remember that Go uses
+To understand why this works, it's important to remember that Go uses
 interfaces in two different ways:
 
 ```go
@@ -111,7 +111,7 @@ NumberAdd[int64](3, 4)   // Ok: type explicitly chosen
 
 ## Conclusion
 
-If you don’t know the type in advance, like with a dynamic JSON
+If you don't know the type in advance, like with a dynamic JSON
 response, use empty interfaces (like `any`) with runtime type checks. This
 provides flexibility, but at the cost of safety and performance.
 
